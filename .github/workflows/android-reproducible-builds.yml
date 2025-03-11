@@ -63,8 +63,13 @@ jobs:
           pip install pipx
           pipx install pyvenv
 
+      - name: ANDROID_HOME
+        run: echo $ANDROID_HOME
+
       - name: Install android sdk
         run: |
+          cd /opt/android
+          export ANDROID_HOME=$PWD
           wget https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
           unzip commandlinetools-linux-11076708_latest.zip
           ./tools/bin/sdkmanager "platforms;android-33" "build-tools;30.0.3" "platform-tools"
