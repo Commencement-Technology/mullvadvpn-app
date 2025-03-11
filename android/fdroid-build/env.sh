@@ -14,7 +14,7 @@ export RUST_ANDROID_GRADLE_PYTHON_COMMAND=/opt/homebrew/bin/python3
 
 # Ensure Rust crates know which tools to use for cross-compilation
 export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.2.12479018"
-export NDK_TOOLCHAIN_DIR="$NDK_PATH/toolchains/llvm/prebuilt/linux-x86_64/bin"
+export NDK_TOOLCHAIN_DIR="$NDK_PATH/toolchains/llvm/prebuilt/darwin-x86_64/bin"
 
 export AR_i686_linux_android="$NDK_TOOLCHAIN_DIR/llvm-ar"
 export AR_x86_64_linux_android="$NDK_TOOLCHAIN_DIR/llvm-ar"
