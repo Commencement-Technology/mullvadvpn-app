@@ -89,6 +89,9 @@ jobs:
       - name: Gradle path
         run: which gradle
 
+      - name: Echo Gradle
+        run: echo $GRADLE_HOME
+
       - name: Init fdroid-server repo
         run: python3 -m venv --system-site-packages env
 
