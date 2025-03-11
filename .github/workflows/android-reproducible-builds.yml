@@ -77,11 +77,8 @@ jobs:
         with:
           repository: f-droid/fdroidserver
 
-      - name: Install fdroidserver
-        run: sudo apt-get install 
-
-      - name: Install gradle
-        run: sudo apt-get install gradle
+      - name: Install fdroidserver and gradle
+        run: sudo apt-get install fdroidserver gradle
 
       - name: Init fdroid-server repo
         run: python3 -m venv --system-site-packages env
