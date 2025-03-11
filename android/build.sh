@@ -68,9 +68,9 @@ else
     exit 2
 fi
 
-$GRADLE_CMD --console plain clean
+$GRADLE_CMD --console plain clean -d
 
-$GRADLE_CMD --console plain "${GRADLE_TASKS[@]}"
+$GRADLE_CMD --console plain "${GRADLE_TASKS[@]}" -d
 
 if [[ "$BUILD_BUNDLE" == "yes" ]]; then
     $GRADLE_CMD --console plain "${BUNDLE_TASKS[@]}"
