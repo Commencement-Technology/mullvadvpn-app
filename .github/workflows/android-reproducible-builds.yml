@@ -83,6 +83,7 @@ jobs:
       - name: Install gradle
         run: |
           curl -s "https://get.sdkman.io" | bash
+          source "/home/runner/.sdkman/bin/sdkman-init.sh"
           sdk install gradle 8.13
 
       - name: Gradle version
