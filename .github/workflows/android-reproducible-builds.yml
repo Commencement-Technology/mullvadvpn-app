@@ -63,6 +63,12 @@ jobs:
           pip install pipx
           pipx install pyvenv
 
+      - name: Install android sdk
+        run: |
+          wget https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+          unzip commandlinetools-linux-11076708_latest.zip
+          ./tools/bin/sdkmanager "platforms;android-33" "build-tools;30.0.3" "platform-tools"
+
       #- name: Prepare fdroidserver
       #  run: |
       #    pyvenv fdroidserver-env
@@ -77,14 +83,8 @@ jobs:
       - name: Install fdroidserver
         run: sudo apt-get install fdroidserver
 
-      - name: Where am I?
-        run: ls
-
       - name: Init fdroid-server repo
         run: python3 -m venv --system-site-packages env
-
-      - name: Where am I 2?
-        run: ls env/bin/
 
       - name: Init fdroid-server
         run: . env/bin/activate
