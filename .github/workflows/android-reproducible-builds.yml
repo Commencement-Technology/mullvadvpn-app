@@ -82,10 +82,10 @@ jobs:
 
       - name: Install gradle
         run: |
+          sudo apt-get remove gradle
           curl -s "https://get.sdkman.io" | bash
           source "/home/runner/.sdkman/bin/sdkman-init.sh"
           sdk install gradle 8.13
-          sudo apt-get remove gradle
 
       - name: Gradle version
         run: gradle --version
