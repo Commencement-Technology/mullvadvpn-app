@@ -10,7 +10,7 @@ export GOROOT="$HOME/go"
 export PATH="$GOROOT/bin:$PATH"
 
 # Set up python3 path for the rust gradle plugin
-export RUST_ANDROID_GRADLE_PYTHON_COMMAND=/usr/bin/python3
+export RUST_ANDROID_GRADLE_PYTHON_COMMAND=/opt/homebrew/bin/python3
 
 # Ensure Rust crates know which tools to use for cross-compilation
 export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.2.12479018"
