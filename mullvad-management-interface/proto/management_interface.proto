@@ -138,7 +138,7 @@ message AppUpgradeEvent {
   oneof event {
     AppUpgradeDownloadStarting download_starting = 1;
     AppUpgradeDownloadProgress download_progress = 2;
-    AppUpgradeDownloadCanceled download_canceled = 3;
+    AppUpgradeAborted upgrade_aborted = 3;
     AppUpgradeVerifyingInstaller verifying_installer = 4;
     AppUpgradeStartingInstaller starting_installer = 5;
     AppUpgradeError error = 6;
