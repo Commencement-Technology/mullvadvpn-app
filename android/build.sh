@@ -72,6 +72,8 @@ ls $ANDROID_NDK_HOME
 
 # $GRADLE_CMD --console plain clean
 
+$GRADLE_CMD --console plain tasks
+
 $GRADLE_CMD --console plain "${GRADLE_TASKS[@]}"
 
 if [[ "$BUILD_BUNDLE" == "yes" ]]; then
