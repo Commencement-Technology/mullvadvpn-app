@@ -87,7 +87,7 @@ jobs:
         run: gradle --version
 
       - name: Gradle path
-        run: where gradle
+        run: which gradle
 
       - name: Init fdroid-server repo
         run: python3 -m venv --system-site-packages env
