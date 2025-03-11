@@ -70,7 +70,7 @@ fi
 
 ls $ANDROID_NDK_HOME
 
-$GRADLE_CMD --console plain clean
+# $GRADLE_CMD --console plain clean
 
 $GRADLE_CMD --console plain "${GRADLE_TASKS[@]}"
 
