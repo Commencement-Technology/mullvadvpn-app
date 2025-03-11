@@ -78,7 +78,10 @@ jobs:
           repository: f-droid/fdroidserver
 
       - name: Install fdroidserver
-        run: sudo apt-get install fdroidserver
+        run: sudo apt-get install 
+
+      - name: Install gradle
+        run: sudo apt-get install gradle
 
       - name: Init fdroid-server repo
         run: python3 -m venv --system-site-packages env
@@ -123,8 +126,8 @@ jobs:
       - name: Update metadata
         run: sed -i 's/commit-hash/${{ github.sha }}/' metadata/net.mullvad.mullvadvpn.yml
 
-      - name: Rewrite metadata
-        run: fdroid rewritemeta net.mullvad.mullvadvpn -v
+      #- name: Rewrite metadata
+      #  run: fdroid rewritemeta net.mullvad.mullvadvpn -v
 
       - name: Build app
         run: fdroid build net.mullvad.mullvadvpn:24090099 -v
