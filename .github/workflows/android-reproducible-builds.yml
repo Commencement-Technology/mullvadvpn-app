@@ -81,7 +81,9 @@ jobs:
         run: sudo apt-get install fdroidserver
 
       - name: Install gradle
-        run: sudo apt-get install gradle
+        run: |
+          curl -s "https://get.sdkman.io" | bash
+          sdk install gradle 8.13
 
       - name: Gradle version
         run: gradle --version
