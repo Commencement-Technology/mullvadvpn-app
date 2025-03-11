@@ -45,6 +45,7 @@ Builds:
     build:
       - NDK_PATH="$$NDK$$" source ../fdroid-build/env.sh
       - cargo install --force cbindgen --version "0.26.0" --locked
+      - echo $NDK_TOOLCHAIN_DIR "$$NDK$$"
       - ../build.sh --fdroid
     ndk: 27.2.12479018
 
