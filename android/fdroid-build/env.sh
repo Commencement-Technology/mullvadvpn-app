@@ -9,6 +9,9 @@ source "$HOME/.cargo/env"
 export GOROOT="$HOME/go"
 export PATH="$GOROOT/bin:$PATH"
 
+# Set up python3 path for the rust gradle plugin
+ENV RUST_ANDROID_GRADLE_PYTHON_COMMAND=/usr/bin/python3
+
 # Ensure Rust crates know which tools to use for cross-compilation
 export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.2.12479018"
 export NDK_TOOLCHAIN_DIR="$NDK_PATH/toolchains/llvm/prebuilt/linux-x86_64/bin"
